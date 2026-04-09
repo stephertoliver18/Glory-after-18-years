@@ -1,9 +1,11 @@
+This is the University (UofM) Project for Data 2010 on basic data science tools, including basic data cleaning tools, Exploratory Data Analysis and Visualisation, Data Analysis with Random Forests classification and K-Means Clustering to find out predictor variabes.
+
 Setup:
-Install the IPL Dataset from Kaggle : https://www.kaggle.com/datasets/chaitu20/ipl-dataset2008-2025
+Install the IPL Dataset from Kaggle: https://www.kaggle.com/datasets/chaitu20/ipl-dataset2008-2025
 
 Unzip IPL.csv.zip — make sure the extracted IPL.csv file is in the same folder as rcb_analysis.ipynb
 
-Open a terminal in that folder and launch Jupyter, or if you're using colab make sure to include the IPL.csv file manually
+Open a terminal in that folder and launch Jupyter, or if you're using Google Colab make sure to include the IPL.csv file manually
 
 Run all the cells from top to bottom
 
